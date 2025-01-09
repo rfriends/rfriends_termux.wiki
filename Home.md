@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.sh
 2024/06/21のバージョンは0.119.0-beta.1です。  
   
 Github  
-  
+  ~~aaaa~~
   ~~ https://github.com/termux/termux-app/releases   ~~
   
  ~~https://github.com/termux/termux-app/releases/download/v0.119.0-beta.1/termux-app_v0.119.0-beta.1+apt-android-7-github-debug_universal.apk ~~ 
