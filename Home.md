@@ -11,7 +11,7 @@
 初版：2021/01/19  
 改版：2025/01/09  
   
-１．準備  
+## １．準備  
 以下のものが必要になります。  
   
 androidスマートホンまたはタブレット(OS5.0以上)  
@@ -22,9 +22,9 @@ androidOS5.0未満では動作しません。
   
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.sh  
   
-２．Termuxのインストール   
+## ２．Termuxのインストール   
   
-1.1 Termuxのダウンロード  
+### 1.1 Termuxのダウンロード  
   
 　以下のリンクよりスマホのダウンロードディレクトリにtermuxをダウンロードしてください。  
   
