@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > インストール時にセキュリティ関連のアラームが表示されますが、基本は許可で進めてください。気になる方はインストールを中止してください。  
   
+![20240730031653](https://github.com/user-attachments/assets/25805019-414e-4d84-9bfa-4ab47cd112d1)
+
 初版：2021/01/19  
 改版：2025/01/09  
   
@@ -41,8 +43,12 @@ https://f-droid.org/repo/com.termux_1020.apk
   
 　ファイルマネージャを起動し、ダウンロードディレクトリにあるcom.termux_1020.apkをタップしてtermuxをインストールしてください。  
   
+![20240731170225](https://github.com/user-attachments/assets/8b2ea8c4-add9-47d8-9b68-bcfc2ee4e418)
+
 上記のような画面が出たら、"詳細"を押して下さい。（androidのバージョンにより画面は異なります）  
   
+![20240731170246](https://github.com/user-attachments/assets/d3dd3e75-d302-4bf9-9f56-fd04849a08c5)
+
 さらに、"インストールする"を押してtermuxのインストールを行ってください。  
   
 以上でtermuxのインストールは完了です。  
@@ -53,6 +59,8 @@ https://f-droid.org/repo/com.termux_1020.apk
   
 Termuxを起動してください。  
   
+![20240731171233](https://github.com/user-attachments/assets/8f616d67-d490-4c0b-803a-5f5451ba937e)
+
 これ以降は、Termux内での操作となります。  
   
 ### 3.2 ツールおよびrfriends3をインストールする  
