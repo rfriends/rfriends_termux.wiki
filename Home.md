@@ -59,10 +59,12 @@ Termuxを起動してください。
   
 1) ダウンロードディレクトリにあるt.shを実行する。  
   
+```
 $ cd  
 $ termux-setup-storage  
 $ cd storage/downloads/  
 $ sh t.sh  
+```
   
 2) 途中、以下のメッセージが出たら許可をタップしてください。  
   
