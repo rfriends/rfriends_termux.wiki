@@ -42,7 +42,7 @@ https://f-droid.org/ja/packages/com.termux/
   
 https://f-droid.org/repo/com.termux_1020.apk  
   
-1.2 Termuxのインストール  
+### 1.2 Termuxのインストール  
   
 　ファイルマネージャを起動し、ダウンロードディレクトリにあるcom.termux_1020.apkをタップしてtermuxをインストールしてください。  
   
@@ -52,15 +52,15 @@ https://f-droid.org/repo/com.termux_1020.apk
   
 以上でtermuxのインストールは完了です。  
   
-３．rfriends3のインストール  
+## ３．rfriends3のインストール  
   
-3.1 Termuxの起動  
+### 3.1 Termuxの起動  
   
 Termuxを起動してください。  
   
 これ以降は、Termux内での操作となります。  
   
-3.2 ツールおよびrfriends3をインストールする  
+### 3.2 ツールおよびrfriends3をインストールする  
   
 1) ダウンロードディレクトリにあるt.shを実行する。  
   
@@ -88,7 +88,7 @@ finished
 $ exit   
 注）終了しないとサービスの有効化で失敗します。  
   
-3.3 サービス（atd, crond,sshd,lighttpd）およびwake-lockの有効化  
+### 3.3 サービス（atd, crond,sshd,lighttpd）およびwake-lockの有効化  
   
 termuxを再度実行後、termux-sevicesを使用してサービス（atd, crond,sshd,lighttpd）およびwake-lockを有効化する。  
   
@@ -109,9 +109,9 @@ wake-lockの有効化を行わないと、スマホがスリープしたとき�
   
 以上でrfriends3のインストールは完了です。Webサーバ（lighttpd）はすでに起動しています。  
   
-４．rfriends3の設定  
+## ４．rfriends3の設定  
   
-4.1 rfriends3のWebサーバへのアクセス  
+### 4.1 rfriends3のWebサーバへのアクセス  
   
 　androidスマホ自身または同一LAN に接続されたPC等からWEBブラウザ（chrome,edge,firefox等）で上記でメモした  
   
@@ -119,7 +119,7 @@ xxx.xxx.xxx.xxx:8000
   
 と入力し、以下のような画面が出たら成功です。ブックマークすると便利です。  
   
-4.2 rfriends3を最新にアップデート  
+### 4.2 rfriends3を最新にアップデート  
   
 ヘルプ - システム更新(SYS)  
   
@@ -127,13 +127,13 @@ xxx.xxx.xxx.xxx:8000
   
 以降、バージョンによりメニュー番号が異なっている可能性があります。  
   
-4.3 デイリー処理の設定  
+### 4.3 デイリー処理の設定  
   
 設定 - 定期実行 - 登録  
   
 を選択し、crontab登録をクリックします。これにより、指定した時刻に予約・録音ができるようになります。  
   
-５．確認テスト  
+## ５．確認テスト  
   
 Timefree - 録音・聴取  
   
@@ -145,9 +145,9 @@ Timefree - 録音・聴取
   
 　以上で、インストールの確認は終了です。  
   
-６．その他  
+## ６．その他  
   
-6.1 外部PCからのSSHアクセス  
+### 6.1 外部PCからのSSHアクセス  
   
 外部からSSHアクセスをしない方は以下の操作は不要です。  
   
@@ -163,7 +163,7 @@ teratermやRLoginを使用すると便利です。
   
 PCがLinuxでWARNINGが出て接続できないときはPCのホームディレクトリの.ssh/known_hostsを削除してみてください。  
   
-6.2 sftpによるファイル転送  
+### 6.2 sftpによるファイル転送  
   
 　sshによるアクセスができたらPCでsftpによるファイル転送に挑戦してみましょう。  
   
@@ -173,7 +173,7 @@ PCがLinuxでWARNINGが出て接続できないときはPCのホームディレ�
   
 成功すると以下のような画面になります。  
   
-6.3 録音ディレクトリ（内部、microSD）の設定  
+### 6.3 録音ディレクトリ（内部、microSD）の設定  
   
 　初期はスマホのダウンロードディレクトリに設定されています。通常はそのまま変更する必要はありません。  
   
@@ -210,7 +210,7 @@ usrdir    :     /storage/1D15-8A5B/Android/media/com.termux/
   
   
   
-７．最後に  
+## ７．最後に  
   
 　以下はいわゆるお約束の記述です。  
   
