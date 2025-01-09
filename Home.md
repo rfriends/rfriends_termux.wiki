@@ -19,7 +19,6 @@ androidOS5.0未満では動作しません。
   
 以下のリンクよりインストールスクリプトをスマホのダウンロードディレクトリにダウンロードしてください。  
   
-https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.arc  
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.zip 
 
   
@@ -76,6 +75,7 @@ Termuxを起動してください。
 $ cd  
 $ termux-setup-storage  
 $ cd storage/downloads/  
+$ unzip t.zip  
 $ sh t.sh  
 ```
   
