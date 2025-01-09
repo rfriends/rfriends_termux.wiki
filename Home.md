@@ -21,6 +21,7 @@ androidOS5.0未満では動作しません。
   
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.arc  
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.zip 
+
   
 ## ２．Termuxのインストール   
   
