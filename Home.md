@@ -89,8 +89,10 @@ $ exit
   
 termuxを再度実行後、termux-sevicesを使用してサービス（atd, crond,sshd,lighttpd）およびwake-lockを有効化する。  
   
+```
 $ cd  
 $ sh svenable.sh  
+```
   
 上記のような画面が出たら、"許可"(または"はい")を押してください。これにより予約録音ができるようになります。  
   
@@ -150,7 +152,9 @@ Timefree - 録音・聴取
   
 SSHアクセスのためのパスワードを設定してください。  
   
+```
 $ passwd  
+```
   
 これで、4.1で取得したIP アドレスを使って、ＰＣ等から  
 ssh -p 8022 hogehoge@XXX.XXX.XXX.XXX  
@@ -182,15 +186,19 @@ rfriends3の画面で
   
 1) スマホのダウンロードディレクトリの場合  
   
+```
 usrdir=/data/data/com.termux/files/home/storage/downloads/usr/  
 tmpdir = ""  
+```
   
 2) 外部microSDの場合  
   
 ~/storage以下にmedia-1というディレクトリが存在しない場合は、termuxがmicroSDを認識していません。termux-setup-storageを再度実行してみてください。  
   
+```
 usrdir = "/data/data/com.termux/files/home/storage/media-1/"  
 tmpdir = ""  
+```
   
 実際のディレクトリは以下になります。  
   
