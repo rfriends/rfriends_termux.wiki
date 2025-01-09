@@ -15,7 +15,7 @@ androidスマートホンまたはタブレット(OS5.0以上)
   
 androidOS5.0未満では動作しません。  
   
-以下のリンクよりインストールスクリプトをスマホのダウンロードディレクトリにダウンロードします。  
+以下のリンクよりインストールスクリプトをスマホのダウンロードディレクトリにダウンロードしてください。  
   
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.sh  
   
@@ -82,7 +82,9 @@ finished
   
 次にexitを入力して、termuxを一旦終了してください。  
   
+```
 $ exit   
+```
 注）終了しないとサービスの有効化で失敗します。  
   
 ### 3.3 サービス（atd, crond,sshd,lighttpd）およびwake-lockの有効化  
