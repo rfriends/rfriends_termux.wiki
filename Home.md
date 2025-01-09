@@ -6,7 +6,6 @@
 > インストール時にセキュリティ関連のアラームが表示されますが、基本は許可で進めてください。気になる方はインストールを中止してください。  
   
 ![20240730031653](https://github.com/user-attachments/assets/25805019-414e-4d84-9bfa-4ab47cd112d1)
-https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.zip
 
 初版：2021/01/19  
 改版：2025/01/09  
@@ -21,6 +20,8 @@ androidOS5.0未満では動作しません。
 以下のリンクよりインストールスクリプトをスマホのダウンロードディレクトリにダウンロードしてください。  
   
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.sh  
+https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.zip 
+https://raw.githubusercontent.com/rfriends/rfriends_termux/main/tmx
   
 ## ２．Termuxのインストール   
   
