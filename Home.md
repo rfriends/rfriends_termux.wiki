@@ -21,7 +21,8 @@ androidOS5.0未満では動作しません。
   
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.sh  
 https://raw.githubusercontent.com/rfriends/rfriends_termux/main/t.zip 
-[tmx.sh](https://raw.githubusercontent.com/rfriends/rfriends_termux/main/tmx)
+[tmx.sh](t.sh)
+[tmx.sh](attach:t.sh)
   
 ## ２．Termuxのインストール   
   
