@@ -166,9 +166,8 @@ Timefree - 録音・聴取
   
 ![20241117095132](https://github.com/user-attachments/assets/4aa70993-d93a-4e5f-8738-ca55ceadcd60)
 
-　録音が終了したら
+　録音が終了したら、androidのファイルマネージャでダウンロードディレクトリ/usrを参照してください。  
 ![20241104045420](https://github.com/user-attachments/assets/98326b6f-d188-4f8a-b849-6193583e02c1)
-、androidのファイルマネージャでダウンロードディレクトリ/usrを参照してください。  
   
 　録音したファイルがtimefree以下に見つかるとおもいます。  
   
